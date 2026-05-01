@@ -36,7 +36,7 @@ POST /flights/AI101/book
 
 - Added validation for inputs
 - Improved exception handling
-- Add unit tests
+- Added unit tests
 - Strengthened service layer separation
 - Ensured thread safety
 
